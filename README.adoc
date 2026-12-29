@@ -1,4 +1,4 @@
-> **Archived.** Superseded by [php-symplib](https://github.com/vrza/php-symplib) (`composer require simple-ipc/php-symplib`).
+IMPORTANT: *Archived.* Superseded by https://github.com/vrza/php-symplib[php-symplib] (`composer require simple-ipc/php-symplib`).
 
 = Tiny IPC library for PHP
 
